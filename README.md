@@ -65,7 +65,7 @@ This repository contains 6 progressive examples:
 
 ```bash
 # Clone the repository
-git clone https://github.com/yourusername/langgraph-research.git
+git clone https://github.com/YangChen7EDU/langgraph-research.git
 cd langgraph-research
 
 # Install dependencies with uv
